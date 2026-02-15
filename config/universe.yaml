@@ -1,0 +1,156 @@
+# Stock Universe - European & US Equities
+
+europe:
+  france:
+    - MC.PA      # LVMH
+    - OR.PA      # L'Oréal
+    - SAN.PA     # Sanofi
+    - AIR.PA     # Airbus
+    - BNP.PA     # BNP Paribas
+    - TTE.PA     # TotalEnergies
+    - RMS.PA     # Hermès
+    - DG.PA      # Vinci
+    - SU.PA      # Schneider Electric
+    - CS.PA      # AXA
+    - CA.PA      # Carrefour
+    - ACA.PA     # Crédit Agricole
+    - GLE.PA     # Société Générale
+    - AI.PA      # Air Liquide
+    - CAP.PA     # Capgemini
+    - KER.PA     # Kering
+    - PUB.PA     # Publicis
+    - EN.PA      # Bouygues
+    - SAF.PA     # Safran
+    - EL.PA      # EssilorLuxottica
+    
+  germany:
+    - SAP.DE     # SAP
+    - SIE.DE     # Siemens
+    - VOW3.DE    # Volkswagen
+    - DAI.DE     # Daimler
+    - BMW.DE     # BMW
+    - ALV.DE     # Allianz
+    - BAS.DE     # BASF
+    - MUV2.DE    # Munich Re
+    - DTE.DE     # Deutsche Telekom
+    - EOAN.DE    # E.ON
+    - ADS.DE     # Adidas
+    - MBG.DE     # Mercedes-Benz
+    - DBK.DE     # Deutsche Bank
+    - HEN3.DE    # Henkel
+    - IFX.DE     # Infineon
+    
+  netherlands:
+    - ASML.AS    # ASML
+    - INGA.AS    # ING
+    - PHIA.AS    # Philips
+    - AD.AS      # Ahold Delhaize
+    - UNA.AS     # Unilever
+    - HEIA.AS    # Heineken
+    - ABN.AS     # ABN AMRO
+    
+  uk:
+    - ULVR.L     # Unilever
+    - AZN.L      # AstraZeneca
+    - HSBA.L     # HSBC
+    - DGE.L      # Diageo
+    - GSK.L      # GSK
+    - BP.L       # BP
+    - SHEL.L     # Shell
+    - RIO.L      # Rio Tinto
+    - BARC.L     # Barclays
+    - VOD.L      # Vodafone
+    
+  italy:
+    - ENEL.MI    # Enel
+    - ISP.MI     # Intesa Sanpaolo
+    - UCG.MI     # UniCredit
+    - ENI.MI     # Eni
+    - LDO.MI     # Leonardo
+    
+  spain:
+    - SAN.MC     # Banco Santander
+    - BBVA.MC    # BBVA
+    - IBE.MC     # Iberdrola
+    - ITX.MC     # Inditex
+    - TEF.MC     # Telefónica
+
+us:
+  technology:
+    - AAPL       # Apple
+    - MSFT       # Microsoft
+    - GOOGL      # Alphabet
+    - META       # Meta
+    - NVDA       # NVIDIA
+    - AVGO       # Broadcom
+    - CSCO       # Cisco
+    - ORCL       # Oracle
+    - ADBE       # Adobe
+    - CRM        # Salesforce
+    - INTC       # Intel
+    - AMD        # AMD
+    - QCOM       # Qualcomm
+    - TXN        # Texas Instruments
+    - AMAT       # Applied Materials
+    
+  financials:
+    - JPM        # JPMorgan
+    - BAC        # Bank of America
+    - WFC        # Wells Fargo
+    - GS         # Goldman Sachs
+    - MS         # Morgan Stanley
+    - C          # Citigroup
+    - BLK        # BlackRock
+    - SCHW       # Charles Schwab
+    - AXP        # American Express
+    - V          # Visa
+    - MA         # Mastercard
+    
+  healthcare:
+    - UNH        # UnitedHealth
+    - JNJ        # Johnson & Johnson
+    - LLY        # Eli Lilly
+    - PFE        # Pfizer
+    - ABBV       # AbbVie
+    - MRK        # Merck
+    - TMO        # Thermo Fisher
+    - ABT        # Abbott
+    - DHR        # Danaher
+    - AMGN       # Amgen
+    
+  consumer:
+    - AMZN       # Amazon
+    - TSLA       # Tesla
+    - WMT        # Walmart
+    - HD         # Home Depot
+    - PG         # Procter & Gamble
+    - KO         # Coca-Cola
+    - PEP        # PepsiCo
+    - COST       # Costco
+    - NKE        # Nike
+    - MCD        # McDonald's
+    - SBUX       # Starbucks
+    
+  industrials:
+    - BA         # Boeing
+    - CAT        # Caterpillar
+    - GE         # General Electric
+    - HON        # Honeywell
+    - UPS        # UPS
+    - LMT        # Lockheed Martin
+    - RTX        # Raytheon
+    - DE         # Deere
+    
+  energy:
+    - XOM        # ExxonMobil
+    - CVX        # Chevron
+    - COP        # ConocoPhillips
+    - SLB        # Schlumberger
+    - EOG        # EOG Resources
+    
+  communication:
+    - DIS        # Disney
+    - CMCSA      # Comcast
+    - NFLX       # Netflix
+    - T          # AT&T
+    - VZ         # Verizon

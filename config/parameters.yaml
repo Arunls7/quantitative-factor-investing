@@ -1,0 +1,57 @@
+# Strategy Parameters
+
+regime_weights:
+  bull:
+    momentum: 0.40
+    quality: 0.30
+    value: 0.15
+    low_vol: 0.15
+  balanced:
+    momentum: 0.30
+    quality: 0.30
+    value: 0.20
+    low_vol: 0.20
+  bear:
+    momentum: 0.10
+    quality: 0.35
+    value: 0.15
+    low_vol: 0.40
+
+portfolio:
+  n_positions: 25
+  min_weight: 0.02
+  max_weight: 0.08
+  max_sector_weight: 0.30
+  rebalance_threshold: 0.03
+
+geographic:
+  europe_weight: 0.70
+  us_weight: 0.30
+
+risk:
+  max_drawdown: 0.10
+  position_stop_loss: 0.15
+  vix_filter: 30
+
+rebalancing:
+  frequency: 'monthly'
+  day_of_month: 1
+
+costs:
+  commission: 0.001
+  slippage: 0.0005
+
+factors:
+  momentum:
+    lookback: 252
+    skip_recent: 21
+  quality:
+    roe_weight: 0.30
+    roa_weight: 0.30
+    margin_weight: 0.20
+    debt_weight: 0.20
+
+backtest:
+  start_date: '2015-01-01'
+  end_date: '2024-12-31'
+  initial_capital: 10000
